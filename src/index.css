@@ -194,3 +194,93 @@ body {
   transform: scale(1.3) rotate(5deg);
   filter: drop-shadow(0 0 10px rgba(255, 51, 102, 0.8));
 }
+
+/* ================= RESPONSIVO PARA MÓVILES ================= */
+@media screen and (max-width: 768px) {
+  /* Ocultar enlaces de texto en la navegación (dejar solo IG y Logos) */
+  .nav-links li:not(:last-child) {
+    display: none; 
+  }
+  
+  .nav-links {
+    gap: 1rem !important;
+  }
+  
+  .glass-nav {
+    padding: 1rem 1.5rem;
+  }
+
+  /* Escalar Logo Giratorio para que no ocupe 90px en celular */
+  .luxx-logo > div {
+    width: 50px !important;
+    height: 50px !important;
+    margin-right: 10px !important;
+    margin-left: 0 !important;
+  }
+  
+  .luxx-logo {
+    font-size: 1.1rem !important;
+    letter-spacing: 1px !important;
+  }
+
+  /* Centrar e interponer Textos del Hero encima del 3D */
+  .hero-title {
+    font-size: 3.8rem;
+    line-height: 1;
+    margin-top: 5vh !important;
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.6) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    color: #e0e0e0;
+  }
+
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 5vh !important;
+  }
+
+  .btn-primary {
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+  }
+
+  /* Ajustar espacios de secciones */
+  .content-overlay {
+    padding: 0 1.5rem;
+  }
+  
+  .features-section, .collection-section {
+    padding: 3rem 0 !important;
+  }
+
+  .collection-section h2 {
+    font-size: 1.8rem !important;
+    margin-bottom: 2rem !important;
+  }
+
+  /* Convertir contenedores y cuadros de beneficios a columna */
+  .features-container {
+    flex-direction: column !important;
+    align-items: center;
+    gap: 1.5rem !important;
+  }
+
+  .feature-card {
+    text-align: center;
+    padding: 1.5rem 1.5rem;
+  }
+  
+  .feature-card svg {
+    margin: 0 auto 1rem !important;
+    display: block;
+  }
+}
