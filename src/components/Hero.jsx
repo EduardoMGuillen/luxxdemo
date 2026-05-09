@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const Hero = () => {
   return (
-    <div className="hero-section" style={{ paddingTop: '20vh', minHeight: '100vh' }}>
+    <div className="hero-section">
       <motion.h1 
         className="hero-title"
         initial={{ opacity: 0, y: 50 }}

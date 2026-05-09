@@ -13,7 +13,7 @@ function App() {
     <div className="app-container">
       <Navbar />
       
-      <div className="canvas-container interactive">
+      <div className="canvas-container disable-3d-touch">
         <ThreeCanvas />
       </div>
       
