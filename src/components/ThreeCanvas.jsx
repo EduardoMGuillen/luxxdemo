@@ -19,7 +19,7 @@ const ThreeCanvas = () => {
   return (
     <Canvas
       camera={{ position: [0, 1, 4.5], fov: cameraFov }}
-      style={{ width: '100%', height: '100%' }}
+      style={{ width: '100%', height: '100%', touchAction: isMobile ? 'auto' : 'none' }}
     >
       <color attach="background" args={['#02040b']} />
       <fog attach="fog" args={['#02040b', 5, 30]} />
@@ -54,14 +54,16 @@ const ThreeCanvas = () => {
       </group>
       
       <Environment preset="city" />
-      <OrbitControls 
-        enableZoom={false} 
-        enablePan={false}
-        autoRotate={false}
-        autoRotateSpeed={1.0}
-        maxPolarAngle={Math.PI / 1.5}
-        minPolarAngle={Math.PI / 3}
-      />
+      {!isMobile && (
+        <OrbitControls 
+          enableZoom={false} 
+          enablePan={false}
+          autoRotate={false}
+          autoRotateSpeed={1.0}
+          maxPolarAngle={Math.PI / 1.5}
+          minPolarAngle={Math.PI / 3}
+        />
+      )}
     </Canvas>
   );
 };
